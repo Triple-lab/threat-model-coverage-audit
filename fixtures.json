@@ -1,0 +1,12 @@
+[
+ {"id":"S1","narrative":"network physical machine personnel supply chain","domains":{"network":"segmentation","physical":"entry","machine":"access","personnel":"roles","supply_chain":"vendor"},"expected_missing":[]},
+ {"id":"S2","narrative":"network physical machine personnel supply chain","domains":{"network":"segmentation","physical":"entry","machine":"access","personnel":"roles"},"expected_missing":["supply_chain"]},
+ {"id":"S3","narrative":"network physical machine personnel supply chain","domains":{"network":"","physical":"entry","machine":"access","personnel":"roles","supply_chain":"vendor"},"expected_missing":["network"]},
+ {"id":"S4","narrative":"network physical machine personnel supply chain","domains":{"network":"segmentation","physical":"entry","machine":"access"},"expected_missing":["personnel","supply_chain"]},
+ {"id":"S5","narrative":"connectivity entry hardware staffing suppliers","domains":{"network":"segmentation","physical":"entry","machine":"access","personnel":"roles","supply_chain":"vendor"},"expected_missing":[]},
+ {"id":"S6","narrative":"network physical personnel supply chain","domains":{"network":"segmentation","physical":"entry","machine":"access","personnel":"roles","supply_chain":"vendor"},"expected_missing":[]},
+ {"id":"S7","narrative":"network physical machine personnel supply chain","domains":{},"expected_missing":["network","physical","machine","personnel","supply_chain"]},
+ {"id":"S8","narrative":"network physical machine personnel supply chain","domains":{"network":"segmentation","physical":"entry","machine":"access","personnel":"roles","supply_chain":"vendor"},"expected_missing":[]},
+ {"id":"S9","narrative":"network physical machine personnel supply chain","domains":{"network":"segmentation","physical":"entry","personnel":"roles","supply_chain":"vendor"},"expected_missing":["machine"]},
+ {"id":"S10","narrative":"network physical machine personnel supply chain","domains":{"network":"segmentation","physical":"entry","machine":"access","personnel":"roles","supply_chain":"vendor"},"expected_missing":[]}
+]
