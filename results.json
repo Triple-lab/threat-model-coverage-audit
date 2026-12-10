@@ -1,0 +1,173 @@
+{
+  "keyword_baseline": {
+    "true_positive": 0,
+    "false_positive": 6,
+    "false_negative": 10,
+    "precision": 0.0,
+    "recall": 0.0,
+    "cases": [
+      {
+        "id": "S1",
+        "expected_missing": [],
+        "predicted_missing": []
+      },
+      {
+        "id": "S2",
+        "expected_missing": [
+          "supply_chain"
+        ],
+        "predicted_missing": []
+      },
+      {
+        "id": "S3",
+        "expected_missing": [
+          "network"
+        ],
+        "predicted_missing": []
+      },
+      {
+        "id": "S4",
+        "expected_missing": [
+          "personnel",
+          "supply_chain"
+        ],
+        "predicted_missing": []
+      },
+      {
+        "id": "S5",
+        "expected_missing": [],
+        "predicted_missing": [
+          "machine",
+          "network",
+          "personnel",
+          "physical",
+          "supply_chain"
+        ]
+      },
+      {
+        "id": "S6",
+        "expected_missing": [],
+        "predicted_missing": [
+          "machine"
+        ]
+      },
+      {
+        "id": "S7",
+        "expected_missing": [
+          "machine",
+          "network",
+          "personnel",
+          "physical",
+          "supply_chain"
+        ],
+        "predicted_missing": []
+      },
+      {
+        "id": "S8",
+        "expected_missing": [],
+        "predicted_missing": []
+      },
+      {
+        "id": "S9",
+        "expected_missing": [
+          "machine"
+        ],
+        "predicted_missing": []
+      },
+      {
+        "id": "S10",
+        "expected_missing": [],
+        "predicted_missing": []
+      }
+    ]
+  },
+  "structured_checker": {
+    "true_positive": 10,
+    "false_positive": 0,
+    "false_negative": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "cases": [
+      {
+        "id": "S1",
+        "expected_missing": [],
+        "predicted_missing": []
+      },
+      {
+        "id": "S2",
+        "expected_missing": [
+          "supply_chain"
+        ],
+        "predicted_missing": [
+          "supply_chain"
+        ]
+      },
+      {
+        "id": "S3",
+        "expected_missing": [
+          "network"
+        ],
+        "predicted_missing": [
+          "network"
+        ]
+      },
+      {
+        "id": "S4",
+        "expected_missing": [
+          "personnel",
+          "supply_chain"
+        ],
+        "predicted_missing": [
+          "personnel",
+          "supply_chain"
+        ]
+      },
+      {
+        "id": "S5",
+        "expected_missing": [],
+        "predicted_missing": []
+      },
+      {
+        "id": "S6",
+        "expected_missing": [],
+        "predicted_missing": []
+      },
+      {
+        "id": "S7",
+        "expected_missing": [
+          "machine",
+          "network",
+          "personnel",
+          "physical",
+          "supply_chain"
+        ],
+        "predicted_missing": [
+          "machine",
+          "network",
+          "personnel",
+          "physical",
+          "supply_chain"
+        ]
+      },
+      {
+        "id": "S8",
+        "expected_missing": [],
+        "predicted_missing": []
+      },
+      {
+        "id": "S9",
+        "expected_missing": [
+          "machine"
+        ],
+        "predicted_missing": [
+          "machine"
+        ]
+      },
+      {
+        "id": "S10",
+        "expected_missing": [],
+        "predicted_missing": []
+      }
+    ]
+  }
+}
