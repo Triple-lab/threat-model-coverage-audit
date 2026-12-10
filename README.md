@@ -39,6 +39,14 @@ python coverage_check.py
 
 The script loads `fixtures.json` from the same directory and prints a JSON report to standard output. The output includes aggregate true-positive, false-positive and false-negative counts, precision and recall, and expected and predicted missing domains for each case. `results.json` contains an example run.
 
+Run your own labeled cases and save the output to a separate file:
+
+```bash
+python coverage_check.py --input examples/custom-cases.json --output custom-results.json
+```
+
+The input must be a JSON array of cases. The CLI checks for unique non-empty IDs, a string narrative, valid domain names with string values, and valid unique labels. An invalid input exits with an error; the output cannot overwrite the input file. An existing output file may be overwritten.
+
 ## Input format
 
 Each fixture contains an identifier, a narrative, a map of domain fields, and the expected missing domains. For example:
@@ -86,9 +94,19 @@ A stronger evaluation would use a separately collected set of public threat mode
 
 ```text
 ├── coverage_check.py  # Checker, baseline and scoring
-├── fixtures.json      # Ten synthetic test records
-└── results.json       # Example per-case and aggregate output
+├── fixtures.json              # Ten synthetic test records
+├── results.json               # Original pilot output
+├── examples/custom-cases.json # Small custom-input example
+└── tests/test_coverage.py     # Validation and scoring tests
 ```
+
+## Tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The tests cover missing values, invalid input, and aggregate scoring. GitHub Actions runs them on Python 3.10 and 3.12. These tests check the implementation, not the quality of the underlying security analysis.
 
 ## References
 

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "example-1",
+    "narrative": "A draft discusses network and personnel security.",
+    "domains": {
+      "network": "Network boundaries are documented.",
+      "personnel": "Reviewer roles are documented."
+    },
+    "expected_missing": ["physical", "machine", "supply_chain"]
+  }
+]
